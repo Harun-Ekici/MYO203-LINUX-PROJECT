@@ -8,3 +8,5 @@ BTK Akademi Sertifikalar
 2. [Kali Linux](https://btkakademi.gov.tr/portal/c/cf14d991-4f89-4a56-8701-aa7064414e41)  
 
 ![gif](https://github.com/Harun-Ekici/MYO203-LINUX-PROJECT/blob/main/tty.gif)
+
+![gif](./tty.gif)
